@@ -1,0 +1,5 @@
+{
+  "name": "TerraVis: A Planetary Perspective",
+  "description": "An interactive data visualization application that explores Earth's environmental and geological data from the Terra database, offering a unique perspective from space to our planet's surface.",
+  "requestFramePermissions": []
+}
